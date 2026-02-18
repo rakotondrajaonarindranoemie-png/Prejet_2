@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+  <meta http-equiv="CONTENT-TYPE" tcontent="text/html charset="UTF-8" type="text/css">
+  <title>portfolio Mira Rajao</title>
+  <link href="style.css">
+  <style>
+  body {
+    font-family: times new roman, time, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color:#cccccc;
+    font-style: italic;
+    background-image: url("mn.jpg");
+  }
+  img  {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 20px;
+  border: 3px solid #007bff;
+    }
+head {
+    background: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+section {
+    padding: 20px;
+    margin: 20px;
+    background: #f0ffff ;
+    border-radius: 10px;
+}
+h1 {
+  color: black;
+  text-aling: right;
+  text-shadow: 2px 1px red;
+  text-decoration-style: underline;
+  }
+footer {
+    text-align: center;
+    padding : 15px;
+    background: #2c3e50;
+    color: white;
+}
+  p{
+    text-align: normal;
+    text-indent: 20px;
+    margin: 20px;
+    padding: 20px;
+    outline-style: solid;
+    outline-color: black;
+  }
+  button{
+    background-color: #f5deb3;
+    padding: 10px;
+    margin: 10px;
+    border:  10
+  }
+
+</style>
+</head>
+<body>
+  <div>
+    <section>
+      <h1>
+    PROFIL
+      </h1>
+    <img class="photo" src="RAJAOFERA.png" alt="RAJAOFERA.png"><br>
+    <ul>
+    <li> Nom : RAJAOFERA </li>
+    <li> Prénom : Mira Nantenaina</li> 
+    <li> Date de naissance et liée : 12 Juin 2006 à AntananarivoII</li>
+    <li> Situation matrimoniale : célibataire </li>
+    <li> Nationalité : Malagsy </li>
+  </ul>
+</section>
+   <section>
+    <h1>
+    CONTACT
+  </h1>
+  <ul>
+    <li> <b>Téléphone : +261 33 61 806 43 </b> </li>
+    <li> <b>Whathsapp : <a href="+261 38 61 584 42"> +261 38 61 584 42 </a> </b></li>
+    <li> <b>Adresse gmail : <a href="nantenainamaana@gmail.com"> nantenainamaana@gmail.com</a></b> </li>
+    <li> <b>Logement : 301.1072BP Fianarantsoa Akofafa_Est</b></li>
+  </ul>
+     </section>
+   <section>
+      <h1> 
+    COMPETENCES et FORMATION
+      </h1>
+    <ul>
+    <li> <b>HTML & CSS </b> </li>
+    <p> <i>Depuis quelque jour je prends le cours html et css, pour construire et transformer un site web et portfolio professionnel, alors je presque metriser, mais je reverai jusqu'à haute niveau</i></p><br>
+    <li> <b>Informatique de base <a href="miaraaah.html"><button>miaraaah.html</button></b></a></li>
+    <p> <i>Quand j'ai été avoir le baclauréat en 2024, j'ai fais un cours informatique de base en <a href="FIARY SOFT">fiary soft</a> au prés de chemin qui va aller à université Andrainjato, je suis étudié la en mois d'octobre 2024 pour prendre un Microsoftword; Microsoftexcel; Microsoftpowerpoint </i></p><br>
+    <li> <b>Langue : Malagasy; français; english</b>
+    </li>
+    </ul>
+  </section>
+    <section>
+  <h1> PROFESSION
+       </h1>
+  <ul>
+    <li><b> Sports : Foot_ball (soccer)</b></li>
+    <p><i> Quand j'ai suis petit en classe de 12éme, j'ai aimé jouer le foot_ball, comme <a href="Lionel Messi">Lionel Messi,</a> jusqu'à nos jours, je l'adore le jeu et de buttaire </i></p>
+  </ul>
+    </section>
+    <footer><i><b>©Mira_Rajao.professionnel_informatique_2026.html</b></i>
+    </footer>
+</body>
+</html>
