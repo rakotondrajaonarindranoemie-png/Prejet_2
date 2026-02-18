@@ -1,22 +1,103 @@
+
 <!DOCTYPE html>
 <html lang="fr">
-    <head>
-        <meta charset="UTF-8">
-        <title>Profil - RAZAFIMANDIMBY Valisoa Helson</title>
-        <link rel="stylesheet" href="Proj.css">
-        </head>
-    <body>
-        <div class="profile-container">
-            <img src="./img/IMG-helison.jpg" alt="Helson" class="profile-image">
-            <h1>RAZAFIMANDIMBY Valisoa Helson</h1>
-            <p><strong>Étudiant en informatique</strong></p>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-            <a href="index.html" class="btn">Retour à la liste des profils</a>
-            </div>
-        <div class="profile-container">
-            <img src="./img/IMG-Mira.jpg" alt="Mira" class="profile-image">
-            <h1>RAJAOFERA Mira Nantenaina</h1>
-            <p><strong>Étudiant en informatique</strong></p>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-            <a href="index.html" class="btn">Retour à la liste des profils</a>
-            </div>
+<head>
+    <meta charset="UTF-8">
+    <title>Liste des Profils</title>
+    <link rel="stylesheet" href="../Proj.css">
+
+    <style>
+        /* Styles du modal */
+        .modal {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.6);
+            justify-content: center;
+            align-items: center;
+        }
+
+        .modal-content {
+            background: white;
+            padding: 20px;
+            width: 350px;
+            border-radius: 10px;
+            text-align: center;
+            position: relative;
+        }
+
+        .close {
+            position: absolute;
+            right: 10px;
+            top: 5px;
+            font-size: 20px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div id="profiles"></div>
+
+    <!-- Modal -->
+    <div id="profileModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <img id="modalImage" width="150" height="150" class="profile-image">
+            <h2 id="modalName"></h2>
+            <p id="modalDescription"></p>
+            <p id="modalText"></p>
+        </div>
+    </div>
+
+    <script>
+        const profils = [
+            { nom: "RAZAFIMANDIMBY Valisoa Helson", image: "../img/IMG-helison.jpg", description: "Étudiant en informatique", texte: "Lorem ipsum doliqua." },
+            { nom: "RAJAOFERA Mira Nantenaina", image: "../img/IMG-Mira.jpg", description: "Étudiant en informatique", texte: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua." },
+            { nom: "RALAINIRINA Jaonarison Fleurio", image: "../img/IMG-fleurio.jpg", description: "Étudiant en informatique", texte: "Lorem ipsum dolor sit amet, consectetur adipiscing elit." },
+            { nom: "ANDRILALAINA Miantsa Fitia Fehizoro", image: "../img/IMG-miantsa.jpg", description: "Étudiant en informatique", texte: "Lorem ipsum dolor sit amet, consectetur adipiscing elit." },
+            { nom: "ANDRIANANTENAINA Fanambintsoa Evah", image: "../img/IMG-evah.jpg", description: "Étudiant en informatique", texte: "Lorem ipsum dolor sit amet, consectetur adipiscing elit." },
+            { nom: "NANTENAINA Jean Christinah", image: "../img/IMG-christinah.jpg", description: "Étudiant en informatique", texte: "Lorem ipsum dolor sit amet, consectetur adipiscing elit." },
+            { nom: "RAZAFIMIANDRISOA Tolojanahary Patricia", image: "../img/IMG-Patricia.jpg", description: "Étudiant en informatique", texte: "Lorem ipsum dolor sit amet, consectetur adipiscing elit." },
+            { nom: "HERINIAINATINARIVOSON Jean Marc", image: "../img/IMG-jean marc.jpg", description: "Étudiant en informatique", texte: "Lorem ipsum dolor sit amet, consectetur adipiscing elit." },
+            { nom: "RAKOTONDRAJAO Narindra Noëmie", image: "../img/IMG-Noëmie.jpg", description: "Étudiant en informatique", texte: "." },
+            { nom: "HARENASOA Malalatina Idéale", image: "../img/IMG-Idéale.jpg", description: "Étudiant en informatique", texte: "Lorem ipsum dolor sit amet, consectetur adipiscing elit." }
+        ];
+
+        const container = document.getElementById("profiles");
+
+        profils.forEach((profil, index) => {
+            container.innerHTML += `
+                <div class="profile-container">
+                    <img src="${profil.image}" alt="${profil.nom}" width="100%" height="400" class="profile-image">
+                    <h1>${profil.nom}</h1>
+                    <p><strong>${profil.description}</strong></p>
+                    <p>${profil.texte.length > 50 ? profil.texte.substring(0, 50) + "..." : profil.texte}</p>
+                    <button class="btn" onclick="openModal(${index})">Voir plus</button>
+                
+                </div>
+            `;
+        });
+
+        const modal = document.getElementById("profileModal");
+        const modalImage = document.getElementById("modalImage");
+        const modalName = document.getElementById("modalName");
+        const modalDescription = document.getElementById("modalDescription");
+        const modalText = document.getElementById("modalText");
+
+        function openModal(index) {
+            const profil = profils[index];
+            modalImage.src = profil.image;
+            modalName.textContent = profil.nom;
+            modalDescription.textContent = profil.description;
+            modalText.textContent = profil.texte;
+            modal.style.display = "flex";
+        }
+
+        document.querySelector(".close").onclick = () => modal.style.display = "none";
+
+        window.onclick = (event) => {
+            if (event.target === modal) modal.style.display = "none";
+        };
+    </script>
+</body>
+</html>

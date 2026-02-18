@@ -7,9 +7,10 @@
 /* BODY */
 body {
     font-family: 'Segoe UI', Tahoma,sans-serif;
-    background: linear-gradient(135deg , #1e3c72, #2a5298);
+    background: linear-gradient(135deg , #725c1e, #2a5298);
     min-height: 100vh;
     display: flex;
+    margin: 20px;
     flex-direction: column;
 }
 /* HEADER */
@@ -75,6 +76,31 @@ header h1 {
     color: #1e3c72;
     transform: translateY(-2px);
 }
+/* PAGE PROFILE */
+.profile-container{
+    max-width: 500px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    padding: 30px;
+    color: white;
+    display:grid;
+    align-items: center;
+    align-content: center;
+}
+#profiles{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+}
+/* .profil-img {
+    width: 50px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 20px;
+} */
 /* HOVER EFFECT */
 .card:hover {
     transform: translateY(-5px) scale(1.02);
